@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Property Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Property Management Dashboard</h1>
+<!-- Dashboard Section -->
+<section id="dashboard-section">
+  <h2>Dashboard Overview</h2>
+  <ul id="dashboard-list">
+    <li>Total Properties: <span id="total-properties">0</span></li>
+    <li>Total Units: <span id="total-units">0</span></li>
+    <li>Total Leases: <span id="total-leases">0</span></li>
+    <li>Total Tenants: <span id="total-tenants">0</span></li>
+    <li>Total Rent Due: <span id="total-rent">0</span></li>
+    <li>Total Maintenance Due: <span id="total-maintenance">0</span></li>
+    <li>Leases Expiring in 30 Days: <span id="expiring-leases">0</span></li>
+  </ul>
+</section>
+
+<!-- Owners Section -->
+<section id="owners-section">
+  <h2>Owners</h2>
+  <form id="owner-form">
+    Name: <input type="text" id="owner-name" required>
+    Contact: <input type="text" id="owner-contact" required>
+    <button type="submit">Add Owner</button>
+  </form>
+  <ul id="owner-list"></ul>
+</section>
+
+<!-- Properties Section -->
+<section id="properties-section">
+  <h2>Properties</h2>
+  <form id="property-form">
+    Name: <input type="text" id="property-name" required>
+    Owner: <select id="property-owner"></select>
+    <button type="submit">Add Property</button>
+  </form>
+  <ul id="property-list"></ul>
+</section>
+
+<!-- Units Section -->
+<section id="units-section">
+  <h2>Units</h2>
+  <form id="unit-form">
+    Name: <input type="text" id="unit-name" required>
+    Property: <select id="unit-property"></select>
+    <button type="submit">Add Unit</button>
+  </form>
+  <ul id="unit-list"></ul>
+</section>
+
+<!-- Banks Section -->
+<section id="banks-section">
+  <h2>Banks</h2>
+  <form id="bank-form">
+    Entity Type:
+    <select id="bank-entity-type">
+      <option value="Owner">Owner</option>
+      <option value="Association">Association</option>
+      <option value="Maintenance Company">Maintenance Company</option>
+    </select>
+    Entity ID: <input type="number" id="bank-entity-id" required>
+    Bank Name: <input type="text" id="bank-name" required>
+    Account Name: <input type="text" id="bank-account-name" required>
+    IFSC: <input type="text" id="bank-ifsc">
+    Branch: <input type="text" id="bank-branch">
+    Account Type: <input type="text" id="bank-type">
+    <button type="submit">Add Bank</button>
+  </form>
+  <ul id="bank-list"></ul>
+</section>
+
+<!-- Leases Section -->
+<section id="leases-section">
+  <h2>Leases</h2>
+  <form id="lease-form">
+    Unit: <select id="lease-unit"></select>
+    Rent: <input type="number" id="lease-rent">
+    Maintenance: <input type="number" id="lease-maintenance">
+    Start: <input type="date" id="lease-start">
+    End: <input type="date" id="lease-end">
+    Percent Escalation: <input type="number" id="lease-escalation">
+    Tenure: <input type="number" id="lease-tenure">
+    Maintained by Association: <input type="checkbox" id="lease-maintained">
+    Rent Bank ID: <input type="number" id="lease-rent-bank">
+    Maintenance Bank ID: <input type="number" id="lease-maint-bank">
+    Security Deposit: <input type="number" id="lease-security">
+    Security Ref1: <input type="text" id="lease-sec-ref1">
+    Security Ref2: <input type="text" id="lease-sec-ref2">
+    Notice Period (Months): <input type="number" id="lease-notice">
+    Minimum Stay (Months): <input type="number" id="lease-min-stay">
+    Comments: <input type="text" id="lease-comments">
+    <button type="submit">Add Lease</button>
+  </form>
+  <ul id="lease-list"></ul>
+</section>
+
+<!-- Tenants Section -->
+<section id="tenants-section">
+  <h2>Tenants</h2>
+  <form id="tenant-form">
+    Lease ID: <input type="number" id="tenant-lease" required>
+    Name: <input type="text" id="tenant-name" required>
+    Age: <input type="number" id="tenant-age">
+    Permanent Address: <input type="text" id="tenant-address">
+    Father Name: <input type="text" id="tenant-father">
+    Husband Name: <input type="text" id="tenant-husband">
+    Adhaar: <input type="text" id="tenant-adhaar">
+    PAN: <input type="text" id="tenant-pan">
+    Passport: <input type="text" id="tenant-passport">
+    Emergency1 Name: <input type="text" id="tenant-em1-name">
+    Emergency1 Mobile: <input type="text" id="tenant-em1-mob">
+    Emergency2 Name: <input type="text" id="tenant-em2-name">
+    Emergency2 Mobile: <input type="text" id="tenant-em2-mob">
+    Emergency3 Name: <input type="text" id="tenant-em3-name">
+    Emergency3 Mobile: <input type="text" id="tenant-em3-mob">
+    <button type="submit">Add Tenant</button>
+  </form>
+  <ul id="tenant-list"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

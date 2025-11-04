@@ -1,0 +1,10 @@
+PropertyManagement/
+│
+├─ server.js              # Backend code (Node.js + Express)
+├─ package.json           # Node.js dependencies
+├─ database.db            # SQLite database
+├─ public/                # Frontend folder
+│   ├─ index.html         # HTML UI
+│   ├─ script.js          # Frontend JS for API calls + charts
+│   └─ style.css          # Styling with colors
+└─ README.md              # Setup instructions
